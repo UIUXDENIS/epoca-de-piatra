@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ro" class="fara-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Epoca de Piatră, restaurant într-o mină de calcar din Brănești</title>
+<meta name="description" content="Restaurant într-o mină de calcar din Brănești, la 5 km de Orheiul Vechi. Vezi meniul cu prețuri, cele 28 de vinuri și rezervă o masă la 0793 33 666.">
+<meta name="theme-color" content="#0b1220">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_MD">
+<meta property="og:title" content="Epoca de Piatră, restaurant într-o mină de calcar">
+<meta property="og:description" content="Brănești, la 5 km de Orheiul Vechi. Intră în mină, vezi meniul și rezervă o masă.">
+<meta property="og:image" content="https://uiuxdenis.github.io/epoca-de-piatra/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preload" href="assets/fonts/taietura.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/faculty-glyphic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<script>(function(h){var g=0;try{var c=document.createElement('canvas').getContext('webgl2');g=!!c;c&&c.getExtension('WEBGL_lose_context')&&c.getExtension('WEBGL_lose_context').loseContext()}catch(e){}h.className=g&&!/[?&]fara3d/.test(location.search)?'js':'js fara3d'})(document.documentElement)</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Epoca de Piatră","telephone":"+37379333666","email":"epocadepiatra25@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Brănești","addressRegion":"Orhei","postalCode":"MD-3515","addressCountry":"MD"},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"11:00","closes":"20:00"},"acceptsReservations":true,"sameAs":["https://www.facebook.com/EpocadePiatra/","https://www.instagram.com/epocadepiatrawine/"]}</script>
+</head>
+<body>
+<a class="sari" href="#continut">Sari la conținut</a>
+<canvas id="mina" aria-hidden="true"></canvas>
+<div id="val" aria-hidden="true"></div>
+
+<header class="bara">
+  <a class="marca" href="#intrare">Epoca de Piatră</a>
+  <div class="semnal" aria-hidden="true"><svg viewBox="0 0 22 16" width="22" height="16"><path class="b1" d="M1 11h4v5H1z"/><path class="b2" d="M7 7h4v9H7z"/><path class="b3" d="M13 3h4v13h-4z"/><path class="taie" d="M2 15 19 1"/></svg><span class="s-text"></span></div>
+  <div class="unelte">
+    <button class="unealta" id="sunet" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 9.5v5h3.5L12 19V5L7.500 9.500z"/><path class="unde" d="M15.500 9q2 3 0 6M18.500 6.500q3.600 5.500 0 11"/><path class="mut" d="m16 9.500 5 5m0-5-5 5"/></svg><span class="u-text doua-et"><span class="e-por">Pornește sunetul</span><span class="e-opr">Oprește sunetul</span></span></button>
+    <button class="unealta" id="deschide-harta" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 5.500h7V11h4v3.500h7V20h-8v-5H8v-4H3z"/></svg><span class="u-text">Harta minei</span></button>
+    <a class="btn btn-mic" href="#rezervari">Rezervă o masă</a>
+  </div>
+</header>
+
+<dialog id="harta" aria-labelledby="harta-titlu">
+  <div class="harta-corp">
+    <div class="harta-cap"><h2 id="harta-titlu">Harta minei</h2><button class="inchide" type="button" data-inchide aria-label="Închide harta"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div>
+    <nav aria-label="Încăperile minei">
+      <svg class="traseu" viewBox="0 0 100 700" preserveAspectRatio="none" aria-hidden="true"><path d="M44 0 58 2 57 38 62 40 60 118 66 121 65 176 57 180 58 214 92 222 95 281 60 288 58 322 88 330 90 384 61 391 57 418 97 428 94 482 59 489 57 520 99 532 98 590 60 598 58 640 70 700 28 700 41 640 43 598 4 588 6 530 42 520 41 489 12 480 14 424 43 418 42 391 16 382 13 332 42 322 40 288 5 279 8 224 41 214 43 180 24 175 26 122 40 118 38 40 41 38Z"/></svg>
+      <ol>
+        <li><a href="#intrare"><strong>Intrarea</strong><span>Ultimul loc cu semnal</span></a></li>
+        <li><a href="#galerie"><strong>Galeria cu desene</strong><span>Mamuți, cai și vânători</span></a></li>
+        <li><a href="#vatra"><strong>Vatra</strong><span>Sala de mese, cu focul în mijloc</span></a></li>
+        <li><a href="#meniu"><strong>Meniul</strong><span>Plăcinte, garnituri, deserturi, băuturi</span></a></li>
+        <li><a href="#vinuri"><strong>Vinurile</strong><span>28 de sticle, cu preț</span></a></li>
+        <li><a href="#sala"><strong>Sala de spectacole</strong><span>Concerte, nunți, conferințe</span></a></li>
+        <li><a href="#rezervari"><strong>Ieșirea</strong><span>Rezervări, program, drum</span></a></li>
+      </ol>
+    </nav>
+  </div>
+</dialog>
+
+<main id="continut">
+  <section class="sec s-intrare" id="intrare" data-k="0"><div class="cadru">
+    <h1>Epoca de Piatră</h1>
+    <div class="intro">
+      <p class="mare">Restaurant într-o mină de calcar din Brănești, la 5 km de Orheiul Vechi.</p>
+      <div class="actiuni"><a class="btn" href="#prag" id="intra">Intră în mină</a><a class="btn btn-linie" href="#meniu">Vezi meniul</a></div>
+    </div>
+  </div></section>
+
+  <section class="sec s-prag" id="prag" data-k="1"><div class="cadru">
+    <div class="umbra"><h2>Aici se pierde semnalul</h2>
+    <p>Sub deal nu ai internet și nici telefonie. Ești la 60 m adâncime, iar aerul are 12–14 °C tot anul. Ia o haină, chiar și vara.</p></div>
+  </div></section>
+
+  <section class="sec s-gal st" id="galerie" data-k="2"><div class="cadru">
+    <div class="lespede l1"><h2>Întâi a fost piatra</h2>
+    <p>Mina are peste 400 de ani. Din ea au rămas 75 km de galerii tăiate în calcar.</p>
+    <p class="indiciu"><span class="cu-mouse">Mișcă lumina pe perete.</span><span class="cu-degetul">Plimbă degetul pe perete.</span></p></div>
+  </div></section>
+
+  <section class="sec s-gal dr" data-k="3"><div class="cadru">
+    <div class="lespede l2"><h2>Apoi a venit vinul</h2>
+    <p>Temperatura rămâne aceeași tot anul, iar umiditatea stă la 90–92%. Pivnițele Brănești își țin vinul aici.</p></div>
+  </div></section>
+
+  <section class="sec s-gal st" data-k="4"><div class="cadru">
+    <div class="lespede l3"><h2>Din 2016 intră și oaspeții</h2>
+    <p>În septembrie 2016 mina s-a deschis pentru vizitatori. Pe pereții ei sunt pictați mamuți, cai și vânători. Cei de aici sunt desenați pentru site.</p></div>
+  </div></section>
+
+  <section class="sec s-vatra" id="vatra" data-k="5"><div class="cadru">
+    <div class="umbra"><h2>Focul stă în mijloc</h2>
+    <p>O vatră rotundă sub o hotă de metal, mese în jur, scaune din scânduri groase, cu blăni de oaie pe ele.</p>
+    <button class="btn btn-tine" type="button" id="ata"><span>Ține apăsat și ațâță focul</span></button></div>
+  </div></section>
+
+  <section class="sec s-meniu" id="meniu" data-k="6"><div class="cadru">
+    <div class="lespede l-meniu"><h2>Învârte piatra și alege</h2>
+    <div class="file" role="tablist" aria-label="Meniul pe categorii"><button role="tab" type="button" id="t-placinte" aria-controls="p-placinte" aria-selected="true" tabindex="0">Plăcinte</button><button role="tab" type="button" id="t-garnituri" aria-controls="p-garnituri" aria-selected="false" tabindex="-1">Garnituri</button><button role="tab" type="button" id="t-deserturi" aria-controls="p-deserturi" aria-selected="false" tabindex="-1">Deserturi</button><button role="tab" type="button" id="t-adaosuri" aria-controls="p-adaosuri" aria-selected="false" tabindex="-1">Adaosuri</button><button role="tab" type="button" id="t-bauturi" aria-controls="p-bauturi" aria-selected="false" tabindex="-1">Fără alcool</button><button role="tab" type="button" id="t-tarie" aria-controls="p-tarie" aria-selected="false" tabindex="-1">Tării</button></div>
+    <div class="liste"><div role="tabpanel" id="p-placinte" aria-labelledby="t-placinte"><h3 class="doar-text">Plăcinte</h3><ul class="pret-lista"><li><span class="n">Plăcinta casei <small>cartofi, brânză de oi și jumări</small></span><span class="p">90</span></li><li><span class="n">La tigaie, cu brânză de vaci</span><span class="p">80</span></li><li><span class="n">La tigaie, cu brânză de oi și vaci</span><span class="p">80</span></li><li><span class="n">La tigaie, cu cartofi și brânză de oi</span><span class="p">80</span></li><li><span class="n">La tigaie, cu cartofi și jumări</span><span class="p">80</span></li><li><span class="n">La tigaie, cu cartofi</span><span class="p">75</span></li><li><span class="n">La tigaie, cu varză</span><span class="p">75</span></li></ul><p class="alergeni">Conțin gluten, ouă și lapte.</p></div>
+      <div role="tabpanel" id="p-garnituri" aria-labelledby="t-garnituri" class="ascuns"><h3 class="doar-text">Garnituri</h3><ul class="pret-lista"><li><span class="n">Mămăligă <small>cu brânză de oi și smântână</small></span><span class="p">65</span></li><li><span class="n">Cartofi cu rozmarin</span><span class="p">75</span></li><li><span class="n">Cartofi pai</span><span class="p">75</span></li><li><span class="n">Platou cu murături</span><span class="p">100</span></li><li><span class="n">Legume la grătar</span><span class="p">125</span></li></ul><p class="alergeni">Mămăliga conține lapte.</p></div>
+      <div role="tabpanel" id="p-deserturi" aria-labelledby="t-deserturi" class="ascuns"><h3 class="doar-text">Deserturi</h3><ul class="pret-lista"><li><span class="n">Cușma lui Guguță</span><span class="p">95</span></li><li><span class="n">Babă Neagră</span><span class="p">115</span></li><li><span class="n">Plăcintă cu vișină</span><span class="p">95</span></li><li><span class="n">Clătite cu cremă de vanilie</span><span class="p">95</span></li><li><span class="n">Mulii <small>clătite cu brânză dulce</small></span><span class="p">85</span></li><li><span class="n">Înghețată prăjită</span><span class="p">95</span></li><li><span class="n">Prune umplute cu nuci</span><span class="p">75</span></li><li><span class="n">Înghețată cu topping</span><span class="p">65</span></li></ul><p class="alergeni">Conțin ouă și lapte, multe și gluten. Prunele sunt cu nuci.</p></div>
+      <div role="tabpanel" id="p-adaosuri" aria-labelledby="t-adaosuri" class="ascuns"><h3 class="doar-text">Adaosuri</h3><ul class="pret-lista lunga"><li><span class="n">Brânză de oi</span><span class="p">20</span></li><li><span class="n">Măsline</span><span class="p">20</span></li><li><span class="n">Mujdei</span><span class="p">15</span></li><li><span class="n">Adjică</span><span class="p">15</span></li><li><span class="n">Smântână</span><span class="p">15</span></li><li><span class="n">Muștar</span><span class="p">15</span></li><li><span class="n">Maioneză</span><span class="p">15</span></li><li><span class="n">Ketchup</span><span class="p">15</span></li><li><span class="n">Pâine</span><span class="p">15</span></li><li><span class="n">Ardei iute</span><span class="p">10</span></li><li><span class="n">Lămâie</span><span class="p">10</span></li></ul><p class="alergeni">Pâinea conține gluten; brânza și smântâna, lapte.</p></div>
+      <div role="tabpanel" id="p-bauturi" aria-labelledby="t-bauturi" class="ascuns"><h3 class="doar-text">Fără alcool</h3><ul class="pret-lista"><li><span class="n">Compot <small>1 l</small></span><span class="p">85</span></li><li><span class="n">Ceai de cătină <small>850 ml</small></span><span class="p">95</span></li><li><span class="n">Ceai, mai multe feluri</span><span class="p">65</span></li><li><span class="n">Espresso sau americano</span><span class="p">40</span></li><li><span class="n">Latte sau cappuccino</span><span class="p">55</span></li><li><span class="n">Suc <small>200–250 ml sau 1 l</small></span><span class="p">25 / 80</span></li><li><span class="n">Cola, Fanta, Sprite</span><span class="p">30</span></li><li><span class="n">Apă „Poiana Brănești” <small>500 ml sau 1,5 l</small></span><span class="p">15 / 25</span></li><li><span class="n">Apă „Borjomi” <small>0,5 l</small></span><span class="p">65</span></li></ul><p class="alergeni">„Poiana Brănești” e apa îmbuteliată chiar de vinărie.</p></div>
+      <div role="tabpanel" id="p-tarie" aria-labelledby="t-tarie" class="ascuns"><h3 class="doar-text">Tării</h3><ul class="pret-lista"><li><span class="n">Divin „Romanești”, 10 ani <small>40 ml sau 500 ml</small></span><span class="p">50 / 450</span></li><li><span class="n">Divin „Romanești”, 7 ani <small>40 ml sau 500 ml</small></span><span class="p">40 / 350</span></li><li><span class="n">Țuică „Nimorinka” <small>40 ml sau 500 ml</small></span><span class="p">30 / 250</span></li><li><span class="n">„Grape” <small>40 ml sau 500 ml</small></span><span class="p">30 / 250</span></li></ul><p class="alergeni">Divin e numele moldovenesc al distilatului de vin învechit.</p></div></div>
+    <p class="nota-meniu">Prețuri în lei, din meniul fotografiat de clienți și văzut la 29.12.2026. Confirmă-le la restaurant. Felurile principale, supele și salatele lipsesc din fotografii: întreabă la <a href="tel:+37379333666">0793 33 666</a>.</p></div>
+  </div></section>
+
+  <section class="sec s-vin" id="vinuri" data-k="7"><div class="cadru">
+    <div class="lespede l-vin"><h2>28 de vinuri, fiecare cu nișa lui</h2>
+    <div class="filtre" role="group" aria-label="Arată doar un fel de vin"><button type="button" data-tip="alb" aria-pressed="false">Albe</button><button type="button" data-tip="roze" aria-pressed="false">Roze</button><button type="button" data-tip="rosu" aria-pressed="false">Roșii</button><button type="button" data-tip="spumant" aria-pressed="false">Spumante</button><button type="button" data-tip="dulce" aria-pressed="false">Dulci</button></div>
+    <div class="ales" aria-live="polite"><p class="ales-gol">Alege o nișă din perete sau răsfoiește vinurile.</p>
+      <div class="ales-plin" hidden><h3 id="v-nume"></h3><p id="v-casa"></p><p class="pret" id="v-pret"></p></div></div>
+    <div class="rand"><button class="rot" type="button" id="v-inapoi" aria-label="Vinul anterior"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><button class="rot" type="button" id="v-inainte" aria-label="Vinul următor"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button><button class="btn btn-mic btn-c" type="button" id="toate" aria-haspopup="dialog">Vezi toată lista</button></div>
+    <p class="nota-meniu">Vin la pahar, 150 ml: 30 lei. La ulcior, 1 l: 210 lei.</p></div>
+  </div></section>
+
+  <section class="sec s-sala" id="sala" data-k="8"><div class="cadru">
+    <div class="umbra"><h2>Sala de spectacole</h2>
+    <p>Aici se țin concerte, recitaluri de poezie, nunți și conferințe. Moldpres scrie că acustica e deosebită.</p>
+    <div class="actiuni"><button class="btn" type="button" id="palme">Bate din palme</button><a class="btn btn-linie" href="#rezervari" data-ocazie="eveniment">Întreabă de un eveniment</a></div>
+    <p class="mic">Ecoul din site e simulat și se aude chiar dacă sunetul e oprit.</p></div>
+  </div></section>
+
+  <section class="sec s-iesire" id="rezervari" data-k="9"><div class="zi">
+    <div class="suna"><h2>Semnalul a revenit. Sună acum.</h2>
+      <a class="telefon" href="tel:+37379333666">0793 33 666</a>
+      <dl class="program"><div><dt>Miercuri–duminică</dt><dd>11:00–20:00</dd></div><div><dt>Luni și marți</dt><dd>închis</dd></div></dl>
+      <p>Confirmă ora la telefon. Listările de pe internet nu dau toate același program.</p>
+      <p>92% dintre cei 468 de oameni care au lăsat o părere pe Facebook recomandă localul (29.12.2026).</p>
+    </div>
+    <form class="lespede l-form" id="cerere" novalidate>
+      <h3>Scrie pentru o masă</h3>
+      <div class="camp"><label for="f-nume">Numele tău</label><input id="f-nume" name="nume" type="text" autocomplete="name" enterkeyhint="next" maxlength="80" required><p class="gresit" id="e-nume"></p></div>
+      <div class="camp"><label for="f-ocazie">Pentru ce scrii</label><select id="f-ocazie" name="ocazie"><option value="masa">Masă la restaurant</option><option value="excursie">Excursie sau degustare</option><option value="eveniment">Eveniment</option></select></div>
+      <div class="doua"><div class="camp"><label for="f-zi">Ziua</label><input id="f-zi" name="zi" type="date" required></div>
+      <div class="camp"><label for="f-ora">Ora</label><select id="f-ora" name="ora"><option>11:00</option><option>11:30</option><option>12:00</option><option>12:30</option><option selected>13:00</option><option>13:30</option><option>14:00</option><option>14:30</option><option>15:00</option><option>15:30</option><option>16:00</option><option>16:30</option><option>17:00</option><option>17:30</option><option>18:00</option><option>18:30</option><option>19:00</option></select></div>
+      <div class="camp"><label for="f-pers">Persoane</label><input id="f-pers" name="pers" type="number" inputmode="numeric" min="1" max="300" value="2" required></div></div>
+      <p class="gresit"><span id="e-zi"></span><span id="e-pers"></span></p>
+      <div class="camp"><label for="f-mesaj">Alte detalii <span>(opțional)</span></label><textarea id="f-mesaj" name="mesaj" rows="2" maxlength="600" enterkeyhint="done"></textarea></div>
+      <div class="actiuni"><button class="btn" type="submit" value="whatsapp">Scrie pe WhatsApp</button><button class="btn btn-c" type="submit" value="email">Scrie pe e-mail</button></div>
+      <p class="nota-meniu" id="stare" role="status">Mesajul se deschide în aplicația ta și îl trimiți tu. Masa e rezervată abia după ce îți răspunde restaurantul.</p>
+    </form>
+    <div class="drum"><h3>Cum ajungi</h3>
+      <p>Brănești, raionul Orhei, <span class="lipit">MD-3515</span>. Sunt 5 km de la Orheiul Vechi, 20 km de la Orhei și 50 km de la Chișinău. Parcarea e gratuită.</p>
+      <a class="btn btn-c" href="https://www.google.com/maps/search/?api=1&amp;query=Epoca+de+Piatra+Branesti+Orhei" target="_blank" rel="noopener">Deschide drumul în Google Maps</a>
+    </div>
+    <div class="real"><h3>Cum arată de fapt</h3>
+      <p>Mina prin care ai trecut e desenată după restaurantul real. Nu e o fotografie. Pozele adevărate sunt pe paginile lor.</p>
+      
+      <div class="actiuni"><a class="btn btn-c" href="https://www.facebook.com/EpocadePiatra/" target="_blank" rel="noopener">Vezi Facebook</a><a class="btn btn-c" href="https://www.instagram.com/epocadepiatrawine/" target="_blank" rel="noopener">Vezi Instagram</a></div>
+    </div>
+  </div>
+  <footer><p>Concept de site realizat de Den Studio. Nu e site-ul oficial al restaurantului.</p><p>Epoca de Piatră, Brănești. <a href="mailto:epocadepiatra25@gmail.com">epocadepiatra25@gmail.com</a></p><p>Date adunate la 29.12.2026 de pe Facebook, wineofmoldova.com, Moldpres, MyMoldova și Restaurant Guru.</p></footer>
+  </section>
+</main>
+
+<dialog id="lista" aria-labelledby="lista-titlu"><div class="lista-corp">
+  <div class="harta-cap"><h2 id="lista-titlu">Toate vinurile</h2><button class="inchide" type="button" data-inchide aria-label="Închide lista"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div>
+  <p>Preț în lei pentru o sticlă de 750 ml. La pahar, 150 ml: 30 lei. La ulcior, 1 l: 210 lei.</p>
+  <h3>Albe</h3><ul class="pret-lista"><li><span class="n">Sauvignon Blanc <small>Vinăria Brănești, sec</small></span><span class="p">130</span></li><li><span class="n">Chardonnay <small>Vinăria Brănești, sec</small></span><span class="p">130</span></li><li><span class="n">Pinot Gris <small>Vinăria Brănești, sec</small></span><span class="p">130</span></li><li><span class="n">Pinot Gris <small>Vinăria Romanești, sec</small></span><span class="p">130</span></li><li><span class="n">Viorica <small>Vinăria Romanești, sec</small></span><span class="p">150</span></li><li><span class="n">Riesling „Uneori” <small>Asconi, sec</small></span><span class="p">220</span></li><li><span class="n">Viorica, Florica, Fetească Regală <small>Trei Mândre, sec</small></span><span class="p">360</span></li></ul>
+  <h3>Roze</h3><ul class="pret-lista"><li><span class="n">Malbec Rose <small>Vinăria Romanești, sec</small></span><span class="p">150</span></li><li><span class="n">Cabernet Sauvignon Rose <small>Sol Negru, Asconi, sec</small></span><span class="p">190</span></li></ul>
+  <h3>Roșii</h3><ul class="pret-lista"><li><span class="n">Cabernet Sauvignon <small>Vinăria Brănești, sec</small></span><span class="p">145</span></li><li><span class="n">Merlot <small>Vinăria Brănești, sec</small></span><span class="p">145</span></li><li><span class="n">Shyraz <small>Vinăria Romanești, sec</small></span><span class="p">180</span></li><li><span class="n">Negru de Romanești <small>Vinăria Romanești, sec</small></span><span class="p">180</span></li><li><span class="n">Roșu de Romanești <small>Vinăria Romanești, sec</small></span><span class="p">180</span></li><li><span class="n">Malbec <small>Sol Negru, Asconi, sec</small></span><span class="p">220</span></li><li><span class="n">Pinot Noir <small>Sol Negru, Asconi, sec</small></span><span class="p">220</span></li><li><span class="n">Fetească Neagră <small>Sol Negru, Asconi, sec</small></span><span class="p">350</span></li><li><span class="n">Rară Neagră <small>Sol Negru, Asconi, sec</small></span><span class="p">400</span></li><li><span class="n">Cabernet Sauvignon, Merlot, Saperavi <small>Divus, sec</small></span><span class="p">480</span></li></ul>
+  <h3>Spumante</h3><ul class="pret-lista"><li><span class="n">Spumant Original <small>Vinăria Brănești, brut sau demisec</small></span><span class="p">135</span></li><li><span class="n">Glera <small>Vinăria Romanești, brut</small></span><span class="p">250</span></li><li><span class="n">„Mied”, din miere <small>alb sau roze, demisec sau demidulce</small></span><span class="p">250</span></li><li><span class="n">„Moscato” Cuvée Blanc <small>brut, extra sec sau dulce</small></span><span class="p">330</span></li></ul>
+  <h3>Dulci</h3><ul class="pret-lista"><li><span class="n">Cabernet Sauvignon de desert <small>Vinăria Brănești, dulce</small></span><span class="p">150</span></li><li><span class="n">Pinot Noir <small>Vinăria Brănești, dulce</small></span><span class="p">150</span></li><li><span class="n">Muscat „Uneori” <small>Asconi, dulce</small></span><span class="p">220</span></li><li><span class="n">Muscat Rose „Uneori” <small>Asconi, dulce</small></span><span class="p">220</span></li><li><span class="n">Isabela <small>vin roșu de desert, licoros</small></span><span class="p">400</span></li></ul>
+</div></dialog>
+<script src="assets/app.js" defer></script>
+</body>
+</html>
